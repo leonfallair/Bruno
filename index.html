@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mein Hund</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+
+    <section class="stage" id="stage">
+      <button class="photo-button" id="photoButton" type="button" aria-expanded="false" aria-controls="options">
+        <img id="photo" src="images/start.jpg" alt="Mein Hund">
+        <span class="mood" id="mood" hidden></span>
+      </button>
+
+      <p class="hint" id="hint">Fahr mit der Maus über das Foto oder tippe es an.</p>
+
+      <div class="options" id="options" role="group" aria-label="Fotos auswählen">
+        <button type="button" data-photo="dickerchen.jpg" data-label="Dickerchen" data-alt="Mein Hund schläft tief und fest">Dickerchen</button>
+        <button type="button" data-photo="nickerchen.jpg" data-label="Nickerchen" data-alt="Mein Hund macht ein Nickerchen">Nickerchen</button>
+        <button type="button" data-photo="sad.jpg" data-label="Sad" data-alt="Mein Hund schaut traurig">Sad</button>
+        <button type="button" data-photo="sexy.jpg" data-label="Sexy" data-alt="Mein Hund posiert">Sexy</button>
+        <button type="button" data-photo="best-buddies.jpg" data-label="Best Buddies" data-alt="Mein Hund mit seinem besten Freund">Best Buddies</button>
+        <button type="button" data-photo="start.jpg" data-label="" data-alt="Mein Hund" class="reset">Zurück zum Start</button>
+      </div>
+    </section>
+
+    <section class="coffee">
+      <button type="button" class="coffee-toggle" id="coffeeToggle" aria-expanded="false" aria-controls="coffeeInfo">
+        Für die Nerds (Lucas): Weitere Informationen zu den Kaffeebohnen 
+      </button>
+
+      <div class="coffee-info" id="coffeeInfo" hidden>
+        <h2>Beschreibung &amp; Empfehlung für die Zubereitung</h2>
+        <dl>
+          <dt>Geschmack</dt>
+          <dd>Mandel, Rohrzucker, Gelbe Steinfrucht</dd>
+          <dt>Sorte</dt>
+          <dd>100 % Arabica, Single Origin</dd>
+        </dl>
+        <p>Auf den vulkanischen Böden in Huehuetenango wächst unser Guatemala Santa Rosa zu einem mild-fruchtigen Tassenprofil heran. Er eignet sich für alle Zubereitungsarten und entwickelt sowohl als Filterkaffee als auch in der Zubereitung mit Druck ein mildes Tassenprofil mit leichten Fruchtnoten und intensiver Süße.</p>
+
+        <h3>Eignet sich am besten für</h3>
+        <ul class="methods">
+          <li>Siebträger</li>
+          <li>French Press</li>
+          <li>Filterkaffee</li>
+        </ul>
+
+        <h3>Informationen über den Kaffee</h3>
+        <p>Mancomunidades Cafetaleras ist ein Zusammenschluss von 691 Kleinproduzenten in der bergigen Region Cuilco in Huehuetenango, auf Höhenlagen zwischen 1.500 und 1.700 Metern. Der Kaffee wächst auf trockenen, vulkanischen Böden und wird auf kleinen Familienfarmen angebaut und verarbeitet, wobei traditionelles Wissen über Generationen weitergegeben wird. Der Anbau unter Schattenbäumen fördert Biodiversität und erhält die Bodenqualität. Dieser Kaffee wird klassisch gewaschen aufbereitet: reife Kirschen werden von Hand geerntet, am selben Tag verarbeitet, fermentiert, gewaschen und schonend getrocknet – für ein klares, ausgewogenes Tassenprofil, das die Herkunft widerspiegelt.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
